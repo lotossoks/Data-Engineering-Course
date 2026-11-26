@@ -1,0 +1,11 @@
+target/
+dbt_packages/
+logs/
+.venv/
+.DS_Store
+.user.yml
+
+# логи автопроверок
+checks.log
+check.log
+*.log
